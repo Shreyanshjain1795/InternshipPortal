@@ -1,6 +1,9 @@
 # 🎯 Internship Recruitment Portal
 
 **Live demo:** https://internship-portal-tan.vercel.app
+<img width="2880" height="1800" alt="Screenshot 2026-12-09 222334" src="https://github.com/user-attachments/assets/a446e7a2-aea6-4c1a-984c-c51b189ced13" />
+<img width="2880" height="1800" alt="Screenshot 2026-12-09 223207" src="https://github.com/user-attachments/assets/c57c87a2-068a-407e-954f-0966624624b6" />
+<img width="2880" height="1800" alt="Screenshot 2026-12-09 222538" src="https://github.com/user-attachments/assets/ee4c7718-dab6-4c16-a483-c2ab4ca6f719" />
 
 A full-stack **MERN** platform that connects students and recruiters — students discover and apply to internship openings, while recruiters post jobs and manage applicants through a real application-tracking pipeline.
 
