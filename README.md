@@ -1,5 +1,7 @@
 # 🎯 Internship Recruitment Portal
 
+**Live demo:** https://internship-portal-tan.vercel.app
+
 A full-stack **MERN** platform that connects students and recruiters — students discover and apply to internship openings, while recruiters post jobs and manage applicants through a real application-tracking pipeline.
 
 Built with **React 19**, **Node.js/Express**, and **MongoDB**, featuring JWT authentication with role-based access control, and **34 tests** (23 backend integration + 11 frontend component tests).
